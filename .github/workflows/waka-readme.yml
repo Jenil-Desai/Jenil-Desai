@@ -13,5 +13,6 @@ jobs:
     steps:
       - uses: athul/waka-readme@v0.3.1
         with:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          # Set this secret to the WakaTime OAuth token, not the write-only plugin API key.
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
           IGNORED_LANGUAGES: YAML JSON TOML
